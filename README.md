@@ -17,3 +17,8 @@
 ## Font
 
 Dosis
+
+## License
+
+[Ruby のロゴ が Creative Commons Attribution-ShareAlike 2.5 License の条項のもと配布されている](https://www.ruby-lang.org/ja/about/logo/)のと同様に、
+VRChat.rbのロゴはCreative Commons Attribution-ShareAlike 4.0 License の条項のもと配布されています。
