@@ -6,6 +6,11 @@
 |文字あり（横長）|![VRChat.rb Logo](./images/vrchatrb-wide.png)|
 |文字あり（縦長）|![VRChat.rb Logo](./images/vrchatrb-tall.png)|
 
+## 3Dロゴ
+
+[unity/vrchatrb-3d.unitypackage](./unity/vrchatrb-3d.unitypackage)に3Dロゴが含まれています。  
+このロゴにはlilToonシェーダーが使用されているため、事前にインストールしておく必要があります。
+
 ## Color Palette
 
 |Color|Oklch|Hex|
